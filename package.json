@@ -1,0 +1,43 @@
+{
+  "name": "@parallax/relay",
+  "version": "0.1.0",
+  "description": "Multi-agent orchestration SDK — spawn, coordinate, and relay messages between AI agents across any provider",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "node --test src/**/*.test.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "ai-agents",
+    "multi-agent",
+    "orchestration",
+    "relay",
+    "mcp",
+    "claude",
+    "codex",
+    "deepseek",
+    "gemini"
+  ],
+  "author": "Parallax Ventures Inc",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/parallax-ventures/relay"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "ws": "^8.16.0",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/ws": "^8.5.0",
+    "@types/uuid": "^9.0.0",
+    "@types/node": "^20.0.0"
+  }
+}
